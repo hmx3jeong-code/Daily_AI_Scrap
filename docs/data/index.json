@@ -1,6 +1,12 @@
 {
-  "latest_date": "2026-12-01",
+  "latest_date": "2026-12-03",
   "reports": [
+    {
+      "date": "2026-12-03",
+      "json": "daily_ai_brief_2026-12-03.json",
+      "md": "daily_ai_brief_2026-12-03.md",
+      "article_count": 10
+    },
     {
       "date": "2026-12-01",
       "json": "daily_ai_brief_2026-12-01.json",
