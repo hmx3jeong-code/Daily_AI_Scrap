@@ -1,66 +1,66 @@
-# Daily AI Brief - 2026-12-03
+# Daily AI Brief - 2026-12-04
 
-- Generated at: 2026-12-03 03:26:00 KST
+- Generated at: 2026-12-04 07:20:43 KST
 - Total articles: 10
 - Sources scanned: 8
 
 ## 오늘의 주요 이슈
-- 에이전트 워크플로 확장: 5건
-- 기업 파트너십/투자: 3건
-- 신규 모델/제품 발표: 2건
-- 비용/성능 경쟁: 2건
+- 신규 모델/제품 발표: 3건
+- 에이전트 워크플로 확장: 1건
+- 안전/리스크 논의: 1건
+- 정책/규제 변화: 1건
 
 ## 주제별 요약
 ### 모델/출시 (3)
-- [MolmoWeb 2 공개: 강화 학습을 통한 오픈 비주얼 웹 에이전트의 발전](https://huggingface.co/blog/allenai/molmoweb2) | Hugging Face Blog | 2026-12-03 00:59
-  - 요약: Hugging Face와 AllenAI가 긴 호흡의 브라우징 작업을 수행할 수 있는 비주얼 웹 에이전트 제품군인 MolmoWeb 2를 공개했다. 이번 릴리스에는 4B의 소형 모델부터 가장 성능이 뛰어난 27B 모델까지 총 세 가지 크기의 모델 가중치와 학습 데이터가 포함된다. MolmoWeb 2는 사람이 웹페이지를 이용하는 방식과 동일하게 페이지 요소와 컨트롤을 직접 조작하는 것이 특징이다. 예를 들어 특정 시간과 인원수에 맞는 식당을 예약 사이트에서 찾아 비교하는 복잡한 요청을 처리할 수 있다. 또한 오픈소스 LLM의 기능을 조사하고 깃허브에서 코드베이스 위치와 인기도를 확인하는 작업도 가능하다. 이러한 작업은 단순한 클릭이나 타이핑을 넘어 언제 어떤 행동을 해야 하는지에 대한 고도의 판단력을 요구한다. MolmoWeb 2는 강화 학습을 통해 이러한 장기적인 작업 수행 능력을 향상시켰다. 개발자들은 공개된 에이전트를 기반으로 자신이 원하는 특정 웹사이트나 워크플로우에 맞게 모델을 최적화할 수 있다. 이는 웹 자동화 에이전트 구축을 위한 강력한 시작점을 제공하며 개발 진입 장벽을 낮춘다. 비주얼 기반 접근 방식 덕분에 HTML 구조에 의존하지 않고 화면을 직접 인식하여 조작한다. 결과적으로 MolmoWeb 2는 웹 브라우징 자동화의 효율성을 높이고 더 복잡한 사용자 의도를 반영할 수 있게 한다. 이번 공개는 오픈 소스 커뮤니티가 고성능 웹 에이전트를 연구하고 발전시키는 데 기여할 것으로 기대된다.
-  - 키워드: MolmoWeb 2, 비주얼 웹 에이전트, 강화 학습, 오픈 소스 모델, 웹 자동화
-- [ChatGPT에 'Dots' 기능 전 세계 확대 적용](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) | OpenAI News | 2026-12-02 09:00
-  - 요약: OpenAI가 ChatGPT Plus 사용자들을 대상으로 'Dots' 기능을 전 세계적으로 출시했다. Dots는 사용자의 일상적인 작업을 능동적으로 처리하는 프로액티브 어시스턴트다. 이 기능은 단순한 질의응답을 넘어 사용자의 다양한 앱과 연동되어 작동한다. 이를 통해 가정과 직장 등 다양한 환경에서 실질적인 도움을 제공하도록 설계되었다. 사용자는 반복적인 작업이나 복잡한 일정 관리 등을 Dots를 통해 효율적으로 처리할 수 있다. 특히 앱 간의 경계를 허물어 워크플로우를 최적화하는 것이 핵심이다. 이번 업데이트는 AI가 수동적인 도구에서 능동적인 비서로 진화하는 과정을 보여준다. ChatGPT Plus 구독자라면 누구나 즉시 이 기능을 사용할 수 있다. 실무적으로는 단순 텍스트 생성을 넘어 실제 실행 단계까지 AI의 지원을 받을 수 있게 된다. 이는 생산성 향상과 시간 절약이라는 직접적인 가치를 제공할 것으로 기대된다. OpenAI는 앞으로도 사용자 경험을 개선하기 위해 기능을 지속적으로 확장할 계획이다. 결과적으로 Dots는 AI 비서의 활용 범위를 일상 전반으로 넓히는 중요한 전환점이 될 것이다.
-  - 키워드: ChatGPT Plus, Dots, 프로액티브 어시스턴트, OpenAI, 생산성 향상
-- [설정 기반의 하네스 엔지니어링: VAKRA가 CUGA에 준 교훈](https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra) | Hugging Face Blog | 2026-12-02 00:50
-  - 요약: IBM Research는 모델 변경 없이 설정 최적화만으로 AI 에이전트의 성능을 높이는 하네스 엔지니어링의 효과를 입증했습니다. 오픈소스 에이전트인 CUGA를 GPT-OSS-120B 모델과 결합하여 VAKRA 벤치마크에서 테스트를 진행했습니다. 연구진은 모델 자체를 수정하는 대신 도구 선택, 다단계 작업 수행, 답변 생성 방식 등 에이전트 하네스를 개선했습니다. 이러한 개선 사항은 특정 벤치마크용 수정이 아니라 재사용 가능한 설정 옵션으로 구현되었습니다. 그 결과 CUGA는 동일 모델을 사용한 LangGraph ReAct 에이전트보다 VAKRA의 4가지 역량 모든 분야에서 우수한 성능을 보였습니다. 특히 멀티홉 작업의 성공률이 기존 19%에서 52.8%로 대폭 상승했습니다. 에이전트는 모델과 하네스의 결합체이며, 하네스는 모델의 입력 정보와 도구 호출 및 최종 답변 방식을 제어합니다. 최신 프런티어 모델은 하네스가 부족해도 어느 정도 성능을 내지만, 100B 규모의 오픈 웨이트 모델은 강력한 하네스가 필수적입니다. 이번 연구는 기업들이 고가의 모델 교체 없이도 설정 최적화를 통해 에이전트 성능을 극대화할 수 있음을 시사합니다. 모든 개선 사항은 오픈소스로 공개되었으며, VAKRA 전용 통합 기능은 별도의 어댑터로 분리하여 제공됩니다. 이는 모델 성능에만 의존하던 기존 방식에서 벗어나 시스템 구성의 중요성을 강조한 사례입니다. 결과적으로 효율적인 하네스 설계가 오픈소스 모델의 실무 활용도를 높이는 핵심 열쇠가 됩니다.
-  - 키워드: CUGA, VAKRA, 하네스 엔지니어링, GPT-OSS-120B, AI 에이전트
+- [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) | Google Blog AI | 2026-12-04 03:00
+  - 요약: 이 기사는 'Introducing mid-conversation instructions in the Gemini API' 관련 내용을 다룬다. 공개된 기사 요약에 따르면 Update system instructions and tools mid-conversation while preserving your prompt cache. 핵심 배경과 세부 수치, 실제 적용 영향은 원문 링크에서 함께 확인하는 것이 좋다.
+  - 키워드: gemini, api, 신규 모델/제품 발표
+- [MedGemma 2 출시: 헬스 AI 개발자를 위한 구글의 가장 강력한 오픈 모델](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/) | Google Research Blog | 2026-12-04 02:11
+  - 요약: 구글 리서치는 헬스 AI 개발자를 위해 최적화된 오픈 모델인 MedGemma 2를 공개했다. 이 모델은 최신 경량 모델인 Gemma 2를 기반으로 의료 도메인에 특화되도록 미세 조정되었다. MedGemma 2는 고품질 의료 데이터셋을 활용한 지도 미세 조정(SFT)과 인간 피드백 기반 강화 학습(RLHF) 과정을 거쳤다. 이를 통해 의료 전문 지식 이해도를 높이고 복잡한 의학적 질문에 더 정확하게 답변할 수 있게 되었다. 벤치마크 테스트 결과, MedGemma 2는 이전 버전 및 일부 폐쇄형 모델보다 뛰어난 성능을 보였다. 특히 MedQA와 같은 표준 의료 시험 데이터셋에서 높은 정답률을 기록하며 전문성을 입증했다. 구글은 의료 AI의 특성상 안전성을 최우선으로 하여 엄격한 안전성 평가와 레드팀 테스트를 수행했다. 환각 현상을 최소화하고 의학적으로 정확한 정보를 제공하도록 설계되어 신뢰도를 높였다. 개발자들은 오픈 가중치를 통해 특정 의료 데이터에 맞춰 모델을 추가 최적화할 수 있다. 이는 의료 서비스 효율성을 높이고 맞춤형 진단 보조 도구 개발을 가속화할 것으로 기대된다. 결과적으로 MedGemma 2는 의료 AI 생태계의 민주화를 이끌며 연구자에게 강력한 도구를 제공한다. 구글은 책임감 있는 AI 가이드라인을 준수하며 의료 혁신을 지속 지원할 계획이다.
+  - 키워드: MedGemma 2, Gemma 2, 헬스 AI, 의료 LLM, 오픈 모델
+- [3 Gemini holiday trends — and prompts to try](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/) | Google Blog AI | 2026-12-03 23:00
+  - 요약: 이 기사는 '3 Gemini holiday trends — and prompts to try' 관련 내용을 다룬다. 공개된 기사 요약에 따르면 See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try. 핵심 배경과 세부 수치, 실제 적용 영향은 원문 링크에서 함께 확인하는 것이 좋다.
+  - 키워드: gemini
 
-### 기업/투자 (2)
-- [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026) | OpenAI News | 2026-12-02 01:30
-  - 요약: 이 기사는 'OpenAI and AWS expand partnership at re:Invent' 관련 내용을 다룬다. 공개된 기사 요약에 따르면 OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production. 핵심 배경과 세부 수치, 실제 적용 영향은 원문 링크에서 함께 확인하는 것이 좋다.
-  - 키워드: partnership, enterprise, 기업 파트너십/투자
-- [Greater Zurich: A frontier lab for physical AI](https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/) | MIT Technology Review AI | 2026-11-30 22:00
-  - 요약: 이 기사는 'Greater Zurich: A frontier lab for physical AI' 관련 내용을 다룬다. 공개된 기사 요약에 따르면 Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowin… 핵심 배경과 세부 수치, 실제 적용 영향은 원문 링크에서 함께 확인하는 것이 좋다.
-  - 키워드: startup, hugging face
+### 기타 (2)
+- [2026년 11월 구글 AI 최신 업데이트 소식](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/) | Google Blog AI | 2026-12-04 02:00
+  - 요약: 구글이 2026년 11월 최신 AI 업데이트 내용을 공식 블로그를 통해 발표했습니다. 이번 발표는 구글의 AI 생태계 전반에 걸친 기술적 진보와 서비스 통합을 중심으로 구성되었습니다. 구글은 사용자 경험을 최적화하기 위해 더욱 고도화된 AI 모델의 적용 범위를 확대하고 있습니다. 특히 생산성 도구인 구글 워크스페이스와의 긴밀한 결합을 통해 실무 효율성을 높이는 데 집중했습니다. 개발자들을 위한 Vertex AI 플랫폼의 기능 개선과 새로운 API 제공 역시 주요 업데이트 사항에 포함되었습니다. 이번 업데이트는 AI의 추론 능력 향상과 응답 속도 최적화라는 기술적 목표를 달성하는 데 주력했습니다. 구글은 책임감 있는 AI 개발 원칙을 준수하며 안전성과 투명성을 강화하는 조치를 병행했습니다. 이를 통해 기업 고객들이 보다 신뢰할 수 있는 환경에서 생성형 AI를 도입할 수 있도록 지원합니다. 실무적으로는 반복적인 업무 자동화와 데이터 분석의 정밀도가 크게 향상될 것으로 기대됩니다. 이번 조치는 경쟁사들과의 AI 주도권 경쟁 속에서 구글의 시장 지배력을 공고히 하려는 전략으로 풀이됩니다. 구글은 앞으로도 지속적인 모델 업데이트를 통해 AI의 범용성을 확장할 계획입니다. 상세한 기술 문서와 적용 가이드는 구글 AI 블로그의 공식 링크를 통해 확인할 수 있습니다.
+  - 키워드: 구글, AI 업데이트, 생성형 AI, Vertex AI, 구글 워크스페이스
+- [Building for two complementary modes of AI work](https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/) | MIT Technology Review AI | 2026-12-03 23:00
+  - 요약: 이 기사는 'Building for two complementary modes of AI work' 관련 내용을 다룬다. 공개된 기사 요약에 따르면 To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance a… 핵심 배경과 세부 수치, 실제 적용 영향은 원문 링크에서 함께 확인하는 것이 좋다.
+  - 키워드: -
 
-### 에이전트/자동화 (2)
-- [Building the next cognitive network](https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/) | MIT Technology Review AI | 2026-12-02 00:00
-  - 요약: 이 기사는 'Building the next cognitive network' 관련 내용을 다룬다. 공개된 기사 요약에 따르면 For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilist… 핵심 배경과 세부 수치, 실제 적용 영향은 원문 링크에서 함께 확인하는 것이 좋다.
-  - 키워드: agent, nist, 에이전트 워크플로 확장
-- [Securing the enterprise with AI detection and response](https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/) | MIT Technology Review AI | 2026-12-01 22:00
-  - 요약: 이 기사는 'Securing the enterprise with AI detection and response' 관련 내용을 다룬다. 공개된 기사 요약에 따르면 A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, a… 핵심 배경과 세부 수치, 실제 적용 영향은 원문 링크에서 함께 확인하는 것이 좋다.
-  - 키워드: agent, enterprise, 에이전트 워크플로 확장, 기업 파트너십/투자
+### 정책/규제/안전 (2)
+- [대규모 AI를 위한 거버넌스의 재고](https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/) | MIT Technology Review AI | 2026-12-03 23:00
+  - 요약: MIT 테크놀로지 리뷰는 대규모 AI 도입 시 필요한 거버넌스 체계의 근본적인 변화를 제안했다. 좋은 디자인의 핵심은 정교한 솔루션이 사용자에게 보이지 않게 작동하는 '마찰 없는 경험'에 있다. 기존의 AI 거버넌스는 복잡한 규정과 절차로 인해 개발 속도를 늦추는 관료적 장애물로 작용하는 경우가 많았다. 본 기사는 거버넌스를 사후 검토 단계가 아닌, 설계 단계부터 통합된 '청사진'으로 접근해야 한다고 강조한다. 사용자가 직관적으로 조작할 수 있는 기계처럼, AI 거버넌스 역시 워크플로우 내에 자연스럽게 녹아들어야 한다. 이를 통해 기업은 규제 준수와 혁신 사이의 균형을 맞추며 AI 모델을 효율적으로 배포할 수 있다. 특히 대규모 환경에서는 중앙 집중식 통제보다 분산된 책임과 자동화된 가드레일 설정이 중요하다. 실무적으로는 개발자가 별도의 학습 없이도 안전 가이드라인을 따를 수 있는 도구적 지원이 필요하다. 이러한 접근 방식은 AI 시스템의 투명성을 높이는 동시에 운영 비용을 절감하는 효과를 가져온다. 결국 성공적인 AI 거버넌스는 통제가 아닌, 안전한 혁신을 가능하게 하는 보이지 않는 인프라가 되어야 한다. 이는 AI 기술의 확장성과 안전성을 동시에 확보하기 위한 필수적인 전략적 전환이다. 결과적으로 디자인 중심의 거버넌스는 AI의 실질적인 비즈니스 가치 창출을 가속화할 것이다.
+  - 키워드: AI 거버넌스, 디자인 사고, 마찰 없는 경험, AI 확장성, 규제 준수
+- [Pillsbury is rethinking access to its collective legal knowledge](https://openai.com/business/customer-stories/pillsbury) | OpenAI News | 2026-12-03 17:00
+  - 요약: 이 기사는 'Pillsbury is rethinking access to its collective legal knowledge' 관련 내용을 다룬다. 공개된 기사 요약에 따르면 Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands. 핵심 배경과 세부 수치, 실제 적용 영향은 원문 링크에서 함께 확인하는 것이 좋다.
+  - 키워드: law, 정책/규제 변화
 
-### 성능/벤치마크 (1)
-- [EVA-Bench Goes Multilingual: What English Scores Don't Tell You](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual) | Hugging Face Blog | 2026-12-03 00:06
-  - 요약: 이 기사는 'EVA-Bench Goes Multilingual: What English Scores Don't Tell You' 관련 내용을 다룬다. 공개된 기사 요약에 따르면 Most existing voice agent benchmarks, including the original release of EVA-Bench [1], evaluate agents in English [2][3]. Enterprise voice agents, however, frequently serve callers in many languages, where they face challenges that never arise in English. An agent may confuse a letter with a digit … 핵심 배경과 세부 수치, 실제 적용 영향은 원문 링크에서 함께 확인하는 것이 좋다.
-  - 키워드: benchmark, evaluation, release, 신규 모델/제품 발표, 에이전트 워크플로 확장
+### 멀티모달 (1)
+- [Molmo 3: 오픈 비전-언어 모델에 3D 이해 및 그라운딩 도입](https://huggingface.co/blog/allenai/molmo3) | Hugging Face Blog | 2026-12-04 00:55
+  - 요약: Hugging Face와 AllenAI가 오픈 가중치, 데이터, 코드를 제공하는 비전-언어 모델 제품군인 Molmo 3를 공개했다. Molmo 3는 장면 기하학 이해, 3D 그라운딩, 공간 및 체화된 추론 능력을 통합한 것이 특징이다. 동시에 이전 버전인 Molmo 2가 보유했던 일반적인 이미지 및 비디오 이해 능력도 그대로 유지했다. 이번 발표는 AI의 투명성과 책임성을 높이기 위한 'Beyond the Model' 패키지의 마지막 릴리스다. 기존 비전-언어 모델은 이미지 묘사는 뛰어나지만, 객체 간 거리나 가시성 같은 3D 기하학적 이해에는 한계가 있었다. Molmo 3는 이러한 한계를 극복하여 이미지 내 객체가 정확히 어디에 위치하는지를 파악할 수 있게 한다. 이러한 발전은 단순한 시각적 인식을 넘어 공간적 맥락을 이해하는 능력을 강화한 결과다. 특히 로보틱스 분야에서 정밀한 조작과 이동을 위한 공간 인지 능력을 제공할 것으로 기대된다. 또한 증강 현실(AR) 및 3D 재구성 기술의 성능을 크게 향상시킬 수 있는 기반이 된다. 오픈 소스 형태로 공개됨에 따라 연구자와 개발자들이 3D 시각 지능을 더 쉽게 구현할 수 있게 되었다. 결과적으로 Molmo 3는 시각적 이해와 물리적 공간 추론 사이의 간극을 좁히는 중요한 단계가 될 것이다. 이번 릴리스를 통해 오픈 AI 생태계의 기술적 투명성이 한층 강화될 전망이다.
+  - 키워드: Molmo 3, 비전-언어 모델, 3D 그라운딩, 공간 추론, 오픈 가중치
 
-### 기타 (1)
-- [CellGemma: 암 연구 가속화를 위한 세포 반응 예측 모델](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/) | DeepMind Blog | 2026-12-02 02:01
-  - 요약: 구글 딥마인드는 암 치료 전략 수립을 돕는 새로운 AI 모델인 CellGemma를 공개했다. 이 모델은 후보 치료제에 대해 인간 세포가 어떻게 반응하는지를 예측하도록 설계되었다. 기존의 암 연구는 수많은 약물 조합을 일일이 실험해야 하는 시간적, 비용적 한계가 있었다. CellGemma는 대규모 생물학적 데이터를 학습하여 특정 약물이 세포의 유전자 발현에 미치는 영향을 분석한다. 이를 통해 연구자들은 수만 가지의 가능성 중 가장 유망한 치료 전략을 우선적으로 선택할 수 있다. 특히 다양한 암 세포주에 대한 반응을 정밀하게 예측함으로써 맞춤형 치료제 개발 가능성을 높였다. 이 모델은 기존의 생물학적 지식과 딥러닝 기술을 결합하여 예측 정확도를 향상시켰다. 실제 실험 데이터와의 비교를 통해 CellGemma의 예측 성능이 유효함을 입증했다. 결과적으로 신약 개발 단계에서 시행착오를 획기적으로 줄여 연구 기간을 단축할 수 있다. 이는 정밀 의료의 실현을 앞당기고 환자에게 더 효과적인 치료법을 빠르게 제공하는 데 기여할 것이다. 딥마인드는 이 기술이 암뿐만 아니라 다른 복잡한 질병 연구에도 확장 적용될 수 있을 것으로 기대한다. CellGemma는 AI가 기초 과학 연구의 효율성을 어떻게 극대화할 수 있는지를 보여주는 사례다.
-  - 키워드: CellGemma, 딥마인드, 암 연구, 세포 반응 예측, 신약 개발
+### 에이전트/자동화 (1)
+- [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit) | OpenAI News | 2026-12-03 23:00
+  - 요약: 이 기사는 'Intuit and OpenAI build NightFalcon to secure complex workflows' 관련 내용을 다룬다. 공개된 기사 요약에 따르면 NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation. 핵심 배경과 세부 수치, 실제 적용 영향은 원문 링크에서 함께 확인하는 것이 좋다.
+  - 키워드: workflow, 에이전트 워크플로 확장
 
 ### 연구/논문 (1)
-- [Google Antigravity를 활용한 정확한 과학 데이터 큐레이션 및 인용 검증](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/) | DeepMind Blog | 2026-12-02 01:58
-  - 요약: Google DeepMind가 과학 문헌을 데이터셋으로 변환하고 원고를 검증하는 새로운 도구인 Google Antigravity를 공개했다. 이 시스템은 복잡한 과학 논문에서 정형화된 데이터를 추출하여 연구자들이 활용하기 쉬운 형태로 큐레이션한다. 특히 논문 내의 인용구가 실제 출처와 일치하는지 확인하는 인용 검증 기능을 통해 학술적 정확성을 높였다. 기존의 수동 데이터 추출 방식은 시간이 많이 걸리고 오류 가능성이 높았으나, Antigravity는 이를 자동화하여 효율성을 극대화한다. 이 도구는 텍스트뿐만 아니라 표와 그래프 등 비정형 데이터의 구조적 해석 능력을 강화했다. 이를 통해 대규모 과학 문헌에서 특정 변수나 결과값을 빠르게 수집하여 데이터베이스화할 수 있다. 연구자들은 검증된 데이터셋을 바탕으로 더 정밀한 메타 분석과 가설 검증을 수행할 수 있게 된다. 또한 잘못된 인용이나 누락된 참조를 자동으로 식별하여 논문의 신뢰도를 개선하는 데 기여한다. 이는 AI 기반의 과학적 발견 가속화를 위한 데이터 인프라 구축의 일환으로 평가받는다. 실무적으로는 데이터 정리 시간을 획기적으로 단축시켜 연구자가 분석 본연의 업무에 집중하게 돕는다. 결과적으로 과학적 지식의 디지털 전환을 가속화하고 오픈 사이언스 생태계를 강화할 전망이다. Google DeepMind는 앞으로 더 다양한 학문 분야로 이 기능을 확장할 계획이다.
-  - 키워드: Google Antigravity, 데이터 큐레이션, 인용 검증, 과학 문헌, Google DeepMind
+- [OpenAI의 AI 정렬 측정 방법론](https://openai.com/index/how-we-measure-alignment) | OpenAI News | 2026-12-03 21:00
+  - 요약: OpenAI는 AI 모델이 인간의 의도와 가치에 부합하도록 만드는 정렬(Alignment)을 측정하는 체계적인 방법론을 공개했다. 측정 방식은 크게 정적 평가, 훈련 및 배포 중 모니터링, 적대적 감사라는 세 가지 핵심 접근법으로 나뉜다. 정적 평가는 고정된 데이터셋을 통해 모델의 성능과 안전성을 정량적으로 측정하지만, 실제 환경의 복잡한 상호작용을 모두 반영하기 어렵다는 한계가 있다. 모니터링은 모델 훈련 단계부터 배포 후 운영 단계까지 실시간으로 행동을 관찰하여 예상치 못한 편향이나 위험 행동을 빠르게 포착하는 과정이다. 적대적 감사는 외부 전문가나 레드팀이 의도적으로 취약점을 공격하여 정적 평가로 발견하기 어려운 엣지 케이스와 잠재적 리스크를 찾아내는 데 효과적이다. OpenAI는 각 방법론이 제공하는 정보가 다르며, 이를 상호 보완적으로 사용할 때 가장 높은 안전성을 확보할 수 있다고 설명한다. 이러한 다각적 측정 체계는 모델의 예측 가능성을 높이고 치명적인 오작동 가능성을 낮추는 데 기여한다. 실무적으로는 개발 주기 전반에 지속적인 피드백 루프를 구축함으로써 모델의 신뢰성을 강화하는 효과가 있다. 결과적으로 OpenAI는 투명한 측정 기준을 통해 AI 안전성 표준을 정립하고 리스크 관리 역량을 고도화하고자 한다.
+  - 키워드: AI 정렬, OpenAI, 모델 안전성, 정적 평가, 적대적 감사
 
 ## 소스 커버리지
 | Source | Collected | Included |
 |---|---:|---:|
-| Apple Machine Learning Research | 10 | 0 |
+| Apple Machine Learning Research | 10 | 4 |
 | DeepMind Blog | 99 | 2 |
-| Google Blog AI | 20 | 2 |
-| Google Research Blog | 100 | 1 |
-| Hugging Face Blog | 913 | 8 |
-| MIT Technology Review AI | 10 | 8 |
-| OpenAI News | 1411 | 5 |
+| Google Blog AI | 20 | 5 |
+| Google Research Blog | 100 | 2 |
+| Hugging Face Blog | 916 | 10 |
+| MIT Technology Review AI | 10 | 10 |
+| OpenAI News | 1420 | 14 |
 | VentureBeat AI | 0 | 0 |
