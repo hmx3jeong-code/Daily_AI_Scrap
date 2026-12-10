@@ -1,159 +1,61 @@
 {
-  "report_date": "2026-12-09",
-  "report_date_kst": "2026-12-09",
-  "generated_at": "2026-12-09T07:56:38.116464+00:00",
-  "generated_at_kst": "2026-12-09T16:56:38.116464+09:00",
+  "report_date": "2026-12-10",
+  "report_date_kst": "2026-12-10",
+  "generated_at": "2026-12-10T11:35:52.484394+00:00",
+  "generated_at_kst": "2026-12-10T20:35:52.484394+09:00",
   "article_count": 10,
   "issues_top": [
     [
       "에이전트 워크플로 확장",
-      2
+      3
     ],
     [
-      "비용/성능 경쟁",
-      2
-    ],
-    [
-      "기업 파트너십/투자",
+      "정책/규제 변화",
       2
     ],
     [
       "신규 모델/제품 발표",
       1
-    ],
-    [
-      "안전/리스크 논의",
-      1
     ]
   ],
   "source_totals": {
-    "OpenAI News": 1426,
+    "OpenAI News": 1429,
     "Google Research Blog": 100,
     "Google Blog AI": 20,
-    "DeepMind Blog": 0,
-    "Hugging Face Blog": 920,
+    "DeepMind Blog": 99,
+    "Hugging Face Blog": 922,
     "MIT Technology Review AI": 10,
     "VentureBeat AI": 0,
     "Apple Machine Learning Research": 10
   },
   "source_kept": {
-    "OpenAI News": 11,
+    "OpenAI News": 9,
     "Google Research Blog": 3,
-    "Google Blog AI": 6,
-    "DeepMind Blog": 0,
-    "Hugging Face Blog": 7,
+    "Google Blog AI": 7,
+    "DeepMind Blog": 1,
+    "Hugging Face Blog": 9,
     "MIT Technology Review AI": 5,
     "VentureBeat AI": 0,
-    "Apple Machine Learning Research": 6
+    "Apple Machine Learning Research": 3
   },
   "llm_stats": {
     "attempted": 10,
-    "success_json": 10,
+    "success_json": 8,
     "success_freeform": 0,
-    "fallback": 0,
+    "fallback": 2,
     "enabled_after_run": true,
-    "last_error": "",
+    "last_error": "Error code: 503",
     "init_error": ""
   },
   "articles": [
     {
-      "source": "Google Research Blog",
-      "authority": "official",
-      "title": "글로벌 모델, 지역의 강: WMO와 함께하는 홍수 예측 파일럿 프로젝트",
-      "title_original": "Global models, local rivers: our flood forecasting pilot with the WMO",
-      "link": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
-      "published_raw": "Tue, 08 Dec 2026 22:34:04 +0000",
-      "published_local": "2026-12-09 07:34",
-      "primary_topic": "모델/출시",
-      "topics": [
-        "모델/출시"
-      ],
-      "issues": [],
-      "keywords": [
-        "구글",
-        "WMO",
-        "홍수 예측",
-        "AI 모델",
-        "조기 경보 시스템"
-      ],
-      "keywords_original": [
-        "model"
-      ],
-      "summary": "구글은 세계기상기구(WMO)와 협력하여 전 세계 지역 강들의 홍수를 예측하는 파일럿 프로젝트를 진행하고 있다. 이 프로젝트는 AI 기반 글로벌 모델을 활용해 홍수 위험 지역에 정밀한 조기 경보를 제공하는 것이 목표다. 특히 관측 장비가 부족한 개발도상국과 취약 지역의 예측 능력을 향상시키는 데 집중한다. 구글의 AI 모델은 위성 데이터, 과거 수위 기록, 지형 정보 등 방대한 데이터를 학습해 정확도를 높였다. 이를 통해 홍수 발생 가능성을 사전에 파악하고 주민 대피 시간을 충분히 확보하고자 한다. 이번 협력은 유엔의 '모두를 위한 조기 경보' 이니셔티브와 궤를 같이한다. 단순히 모델 구축에 그치지 않고 경보가 실제 주민에게 전달되는 '라스트 마일' 단계의 효율성도 함께 검토한다. 다양한 지형과 기후 조건의 강 유역에서 모델의 확장성과 범용성을 테스트 중이다. AI 모델은 복잡한 수문학적 변수를 빠르게 처리해 기존 물리 모델보다 신속한 결과를 제공한다. 이번 파일럿은 기후 위기 대응 및 재난 관리 체계의 디지털 전환을 가속화할 전망이다. 구글은 WMO와 데이터 공유 및 기술 표준화를 추진하며 공공 안전 기여도를 높이고 있다. 최종적으로 고정밀 홍수 예측 시스템을 구축해 인명과 재산 피해를 최소화하는 것이 핵심이다.",
-      "summary_original": "Climate & Sustainability"
-    },
-    {
       "source": "Hugging Face Blog",
       "authority": "official",
-      "title": "SPECTER3: 과학 논문 및 특허 검색을 위한 임베딩 모델",
-      "title_original": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "link": "https://huggingface.co/blog/allenai/specter3",
-      "published_raw": "Tue, 08 Dec 2026 20:06:21 GMT",
-      "published_local": "2026-12-09 05:06",
-      "primary_topic": "연구/논문",
-      "topics": [
-        "연구/논문",
-        "모델/출시"
-      ],
-      "issues": [
-        "신규 모델/제품 발표",
-        "에이전트 워크플로 확장"
-      ],
-      "keywords": [
-        "SPECTER3",
-        "임베딩 모델",
-        "과학 논문 검색",
-        "특허 검색",
-        "SPECTER-Bench"
-      ],
-      "keywords_original": [
-        "paper",
-        "dataset",
-        "training",
-        "model",
-        "신규 모델/제품 발표",
-        "에이전트 워크플로 확장"
-      ],
-      "summary": "Hugging Face 블로그를 통해 과학 논문과 특허 검색에 최적화된 임베딩 모델 제품군인 SPECTER3가 공개되었습니다. 이번 발표에는 모델과 더불어 과학 검색 및 특허 검색 시스템의 학습과 평가를 위한 데이터셋 및 태스크 모음인 SPECTER-Bench가 함께 포함되었습니다. 임베딩 모델은 텍스트를 수치 벡터로 변환하여 대규모 문서 코퍼스 내에서 유사도를 비교할 수 있게 합니다. 시스템은 벡터 간의 근접성을 바탕으로 관련성을 판단하며, 임베딩 성능이 높을수록 더 정확한 문서를 검색할 수 있습니다. SPECTER3는 최신 대규모 언어 모델(LLM) 기반의 임베더와 학습 방식을 과학적 검색 환경에 맞게 조정했습니다. 특히 과학자와 AI 연구 에이전트가 수행하는 실제 검색 패턴을 반영하여 설계되었습니다. AI 연구 에이전트가 질문에 답하기 위해서는 먼저 정확한 근거 문헌을 찾는 과정이 필수적입니다. SPECTER3는 이러한 검색 단계에서 관련 논문을 효율적으로 추출하여 에이전트의 성능을 높입니다. 이를 통해 방대한 양의 학술 자료와 특허 데이터 속에서 필요한 정보를 빠르게 식별할 수 있습니다. 결과적으로 연구 효율성을 증대시키고 AI 기반의 지식 탐색 워크플로를 확장하는 데 기여합니다. 해당 모델과 벤치마크는 Hugging Face를 통해 공개되어 연구자들이 활용할 수 있습니다. 이는 과학적 데이터 검색의 정밀도를 높이는 중요한 기술적 진전으로 평가됩니다.",
-      "summary_original": "📄 Tech Report | 🤗 Models | 🤗 Data | 💻 Code | 📊 Experimental Results Today, we’re introducing SPECTER3 , a family of embedding models for scientific papers and patents, alongside SPECTER-Bench, a collection of datasets and tasks for training and evaluating scientific search and patent retrieval systems. Embedding models turn text into numerical vectors that search systems can compare across a large corpus of papers, patents, and other documents. The systems judge relevance based on proximity between the vectors, so better embeddings lead the systems to return more relevant documents. SPECTER3 adapts modern large language model–based embedders and their training approaches to the kinds of searches scientists – and the AI research agents they use – regularly perform. Before a research agent can answer a question, it needs to find the right evidence. That might mean retrieving a related pap…"
-    },
-    {
-      "source": "OpenAI News",
-      "authority": "official",
-      "title": "심각한 보안 취약점에 대한 조율된 대응 체계 확장",
-      "title_original": "Scaling a coordinated response to critical vulnerabilities",
-      "link": "https://openai.com/index/vulnerability-response-with-ai",
-      "published_raw": "Tue, 08 Dec 2026 18:00:00 GMT",
-      "published_local": "2026-12-09 03:00",
-      "primary_topic": "정책/규제/안전",
-      "topics": [
-        "정책/규제/안전"
-      ],
-      "issues": [
-        "안전/리스크 논의"
-      ],
-      "keywords": [
-        "OpenAI",
-        "Codex",
-        "보안 취약점",
-        "리스크 평가",
-        "방어 테스트"
-      ],
-      "keywords_original": [
-        "risk",
-        "안전/리스크 논의"
-      ],
-      "summary": "OpenAI는 심각한 보안 취약점에 효율적으로 대응하기 위해 Codex 모델을 활용한 조율된 대응 체계를 구축했다. 이 시스템은 소프트웨어 제품 전반에 걸쳐 보안 리스크를 신속하게 평가하고 대응 프로세스를 자동화하는 데 중점을 둔다. 기존의 수동 대응 방식에서 벗어나 AI를 통해 취약점 분석의 규모를 확장하고 처리 속도를 높였다. 특히 패치가 공식적으로 배포되기 전, AI를 이용해 방어 체계를 미리 테스트함으로써 잠재적 위협을 최소화한다. Codex는 코드 분석 능력을 바탕으로 취약점이 영향을 미치는 범위를 정확히 식별하고 우선순위를 설정한다. 이를 통해 보안 팀은 가장 위험한 취약점에 자원을 집중적으로 투입할 수 있게 되었다. 또한 다양한 소프트웨어 환경에서 발생할 수 있는 엣지 케이스를 빠르게 시뮬레이션한다. 이러한 접근 방식은 제로데이 공격과 같은 긴급 상황에서 대응 시간을 획기적으로 단축시킨다. 결과적으로 OpenAI는 AI를 활용해 보안 운영의 효율성을 극대화하고 제품의 안전성을 강화하고 있다. 이는 AI가 단순한 개발 도구를 넘어 보안 인프라의 핵심 운영 도구로 진화하고 있음을 보여준다. 실무적으로는 보안 패치 주기 단축과 리스크 관리의 정밀도 향상이라는 긍정적인 영향을 미친다.",
-      "summary_original": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
-    },
-    {
-      "source": "Google Blog AI",
-      "authority": "official",
-      "title": "구글 검색에 탑재된 최신 이미지 모델 Nano Banana 3로 이미지 생성 및 편집 가능",
-      "title_original": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "published_raw": "Tue, 08 Dec 2026 17:00:00 +0000",
-      "published_local": "2026-12-09 02:00",
+      "title": "QVAC TranscribePsy2 출시: 모바일에서 GPU까지 지원하는 고정밀 다국어 음성 인식 모델",
+      "title_original": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "published_raw": "Thu, 10 Dec 2026 09:18:08 GMT",
+      "published_local": "2026-12-10 18:18",
       "primary_topic": "모델/출시",
       "topics": [
         "모델/출시",
@@ -161,194 +63,269 @@
       ],
       "issues": [],
       "keywords": [
-        "Nano Banana 3",
-        "구글 검색",
-        "이미지 생성 AI",
-        "이미지 편집",
-        "투명 배경"
+        "TranscribePsy2",
+        "음성 인식",
+        "다국어 모델",
+        "Tether AI Research",
+        "온디바이스 AI"
       ],
       "keywords_original": [
         "model",
-        "image"
+        "speech"
       ],
-      "summary": "구글이 자사의 최신 이미지 생성 모델인 Nano Banana 3를 구글 검색에 통합했다고 발표했습니다. Nano Banana 3는 구글이 지금까지 개발한 이미지 모델 중 가장 뛰어난 성능을 자랑합니다. 이제 사용자들은 구글 검색창에서 직접 텍스트 프롬프트를 입력해 고품질 이미지를 생성할 수 있습니다. 특히 이번 업데이트를 통해 정교한 단계별 편집 기능이 새롭게 도입되었습니다. 사용자는 생성된 이미지의 특정 부분을 선택해 세밀하게 수정하거나 요소를 추가할 수 있습니다. 또한 배경을 투명하게 처리하는 기능이 포함되어 디자인 작업의 효율성을 높였습니다. 이러한 기능은 복잡한 외부 편집 도구 없이 검색 환경 내에서 즉각적인 수정이 가능하게 합니다. 구글은 검색 경험을 단순한 정보 탐색에서 창의적인 콘텐츠 제작 단계로 확장하려는 전략을 가지고 있습니다. Nano Banana 3는 이미지의 정확도와 디테일을 대폭 개선하여 사용자 만족도를 높였습니다. 실무적으로는 마케터나 디자이너가 빠르게 시안을 잡고 수정하는 작업에 큰 도움을 줄 것으로 보입니다. 이번 기능 업데이트는 구글 검색의 AI 통합 가속화를 보여주는 사례입니다. 사용자는 이제 검색과 창작이 동시에 이루어지는 새로운 워크플로우를 경험하게 됩니다.",
-      "summary_original": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new."
+      "summary": "Tether AI Research가 오픈 음성 인식 모델 제품군의 2세대 버전인 TranscribePsy2를 공개했다. 이번 모델은 두 가지 크기로 제공되며, TranscribePsy2-0.6B는 25개 유럽 언어를 지원한다. 해당 모델은 Open ASR 리더보드의 모든 테스트 세트에서 NVIDIA의 Parakeet-TDT-0.6B-v3보다 더 높은 정확도를 기록했다. 또한 TranscribePsy2-250M-EU-sub는 8개 언어를 지원하는 254M 규모의 모델로, 동일 크기의 1세대 모델 대비 오류율을 25% 낮췄다. 두 모델 모두 qvac-fabric-speech.cpp를 통해 스마트폰, 노트북, 워크스테이션에서 GGUF 형식으로 구동 가능하다. GPU 환경에서는 fast-gpu-asr을 통해 PyTorch 또는 TensorRT로 실행할 수 있어 유연한 배포가 가능하다. 이번 출시는 저사양 기기부터 고성능 서버까지 폭넓은 하드웨어 최적화를 달성했다는 점에서 의미가 크다. 실무적으로는 온디바이스 AI 환경에서 고성능 다국어 전사 기능을 구현하는 데 기여할 것으로 보인다. 개발사는 저작권 침해 신고 시 적절한 조치를 취하겠다는 방침을 함께 밝혔다.",
+      "summary_original": "Today, Tether AI Research is releasing TranscribePsy2, the second generation of our open speech recognition family. It comes in two sizes: TranscribePsy2-0.6B , which covers 25 European languages and is more accurate than NVIDIA's Parakeet-TDT-0.6B-v3 on every test set of the Open ASR Leaderboard , and TranscribePsy2-250M-EU-sub , a 254M model for eight languages that makes a quarter fewer errors than the first generation at the same size. Both run on phones, laptops and workstations as GGUF ( 0.6B , 250M-EU-sub ) with qvac-fabric-speech.cpp , and on GPUs in PyTorch or TensorRT through fast-gpu-asr . We will take appropriate actions in response to notice of copyright infringement. If you believe your work has been used or copied in a manner that infringes upon your intellectual property rights, please email data-apps@tether.io identifying and describing both the copyrighted work and all…"
     },
     {
       "source": "Google Blog AI",
       "authority": "official",
-      "title": "Google Analytics의 Ask Advisor로 2026년 성과를 분석하고 2027년 계획을 수립하세요",
-      "title_original": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "published_raw": "Tue, 08 Dec 2026 17:00:00 +0000",
-      "published_local": "2026-12-09 02:00",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "title_original": "Try your Google AI Ultra plan in eligible coding agents",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "published_raw": "Wed, 09 Dec 2026 22:30:00 +0000",
+      "published_local": "2026-12-10 07:30",
       "primary_topic": "모델/출시",
       "topics": [
-        "모델/출시"
-      ],
-      "issues": [],
-      "keywords": [
-        "Google Analytics",
-        "Ask Advisor",
-        "Gemini",
-        "데이터 분석",
-        "성과 진단"
-      ],
-      "keywords_original": [
-        "gemini"
-      ],
-      "summary": "구글이 Google Analytics에 Gemini 기반의 'Ask Advisor' 기능을 도입했습니다. 이 기능은 사용자가 2026년의 성과 데이터를 효율적으로 검토하고 분석할 수 있도록 돕습니다. 대화형 AI 인터페이스를 통해 복잡한 데이터 분석 과정을 단순화한 것이 특징입니다. 사용자는 자연어 질문을 통해 특정 지표의 변동 원인을 진단하고 상세한 인사이트를 얻을 수 있습니다. Gemini의 통찰력을 활용하면 어떤 전략이 실제로 효과적이었는지 빠르게 파악할 수 있습니다. 이를 통해 데이터 기반의 정밀한 성과 진단이 가능해졌으며, 분석된 결과는 2027년 비즈니스 계획 수립의 핵심 기초가 됩니다. 기존의 수동 리포트 작성 시간을 획기적으로 줄여 실무 효율성을 높여줍니다. 실무자는 복잡한 쿼리 없이도 핵심 인사이트를 즉각적으로 도출할 수 있게 되었습니다. 데이터 분석의 진입 장벽을 낮춰 신속한 의사결정을 지원하는 것이 이번 업데이트의 핵심입니다. 구글은 AI를 통해 분석 도구의 사용자 경험을 지속적으로 개선하고 있습니다. 이번 기능은 연말 성과 분석과 차년도 전략 수립의 효율성을 극대화하는 데 기여할 전망입니다.",
-      "summary_original": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details."
-    },
-    {
-      "source": "MIT Technology Review AI",
-      "authority": "media",
-      "title": "포켓몬 고 개발사, 현실 세계를 복제하는 AI 모델 'Vega' 공개",
-      "title_original": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "published_raw": "Tue, 08 Dec 2026 17:00:00 +0000",
-      "published_local": "2026-12-09 02:00",
-      "primary_topic": "모델/출시",
-      "topics": [
-        "모델/출시"
+        "모델/출시",
+        "에이전트/자동화"
       ],
       "issues": [
-        "비용/성능 경쟁"
+        "에이전트 워크플로 확장",
+        "정책/규제 변화"
       ],
       "keywords": [
-        "나이언틱 스페이셜",
-        "Vega",
-        "3D 맵핑",
-        "공간 AI",
-        "디지털 트윈"
+        "gemini",
+        "agent",
+        "에이전트 워크플로 확장",
+        "정책/규제 변화"
       ],
       "keywords_original": [
-        "model",
-        "비용/성능 경쟁"
+        "gemini",
+        "agent",
+        "에이전트 워크플로 확장",
+        "정책/규제 변화"
       ],
-      "summary": "포켓몬 고의 개발사인 나이언틱에서 분사한 나이언틱 스페이셜이 새로운 AI 모델 'Vega'를 공개했다. Vega는 사진과 센서 데이터를 활용해 현실 세계를 정밀한 3D 지도로 변환하는 기능을 갖추고 있다. 이 모델의 가장 큰 특징은 기존 방식보다 훨씬 빠른 속도로 3D 맵을 생성할 수 있다는 점이다. 나이언틱 스페이셜은 이 기술이 기계가 현실 세계를 더 효율적으로 탐색하고 이동하는 데 기여할 것이라고 밝혔다. 기존의 프런티어 모델들과 달리, Vega는 물리적 공간의 디지털 복제본을 만드는 데 특화되어 있다. 이는 단순한 이미지 인식을 넘어 공간의 깊이와 구조를 정확하게 파악하는 기술을 기반으로 한다. 이러한 기술적 진보는 자율 주행 로봇이나 AR 서비스의 정밀도를 높이는 데 필수적이다. 특히 대규모 도시 환경을 빠르게 디지털화하여 실시간 내비게이션에 활용할 수 있는 가능성을 열었다. 기업은 이를 통해 가상 세계와 현실 세계의 경계를 허무는 시각적 지능의 구현을 목표로 한다. 실무적으로는 물류 자동화, 도시 계획, 엔터테인먼트 등 다양한 산업 분야에 적용될 것으로 기대된다. 결과적으로 Vega는 물리적 환경에 대한 AI의 이해도를 한 단계 높이는 중요한 이정표가 될 전망이다. 나이언틱의 공간 데이터 처리 노하우가 AI 모델과 결합되어 강력한 시너지를 낸 사례로 평가받는다.",
-      "summary_original": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…"
+      "summary": "이 기사는 'Try your Google AI Ultra plan in eligible coding agents' 관련 내용을 다룬다. 공개된 기사 요약에 따르면 Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi. 핵심 배경과 세부 수치, 실제 적용 영향은 원문 링크에서 함께 확인하는 것이 좋다.",
+      "summary_original": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
     },
     {
-      "source": "OpenAI News",
+      "source": "Hugging Face Blog",
       "authority": "official",
-      "title": "Perplexity, Codex와 Daybreak로 AI 검색 구축 및 보안 강화",
-      "title_original": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "published_raw": "Tue, 08 Dec 2026 08:00:00 GMT",
-      "published_local": "2026-12-08 17:00",
-      "primary_topic": "모델/출시",
-      "topics": [
-        "모델/출시"
-      ],
-      "issues": [],
-      "keywords": [
-        "Perplexity",
-        "OpenAI",
-        "GPT-6 Astra",
-        "GPT-6 Sol",
-        "Codex"
-      ],
-      "keywords_original": [
-        "gpt"
-      ],
-      "summary": "Perplexity가 OpenAI의 기술을 활용해 AI 검색 엔진의 성능과 보안을 고도화하고 있습니다. 사용자들은 GPT-6 Astra와 GPT-6 Sol 모델을 통해 복잡한 작업들을 효율적으로 수행합니다. 특히 고성능 모델인 GPT-6 시리즈는 정교한 질의응답과 데이터 분석 능력을 제공합니다. 내부 엔지니어들은 Codex를 활용해 소프트웨어 개발 속도를 높이고 있습니다. 또한 Daybreak 시스템을 도입하여 인프라 구축 및 보안 체계를 강화했습니다. 이러한 도구들의 결합은 AI 검색의 정확도와 응답 속도를 동시에 개선하는 결과로 이어졌습니다. Perplexity는 최신 LLM을 통해 사용자 경험을 혁신하며 검색 시장의 경쟁력을 확보하고 있습니다. 개발 프로세스에 AI를 직접 통합함으로써 코드 작성 및 디버깅 효율이 극대화되었습니다. 보안 솔루션인 Daybreak는 데이터 보호와 시스템 안정성을 보장하는 핵심 역할을 합니다. 결과적으로 Perplexity는 더 안전하고 강력한 AI 기반 검색 생태계를 구축하게 되었습니다. 이는 기업용 AI 솔루션이 실제 서비스 개발과 운영에 어떻게 적용되는지를 보여주는 사례입니다. 앞으로도 OpenAI와의 협력을 통해 검색 기술의 한계를 계속해서 확장할 계획입니다.",
-      "summary_original": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
-    },
-    {
-      "source": "OpenAI News",
-      "authority": "official",
-      "title": "밀레니엄, OpenAI 모델 및 전문 지식 활용 범위 확대",
-      "title_original": "Millennium expands access to OpenAI models and expertise",
-      "link": "https://openai.com/index/millennium-expands-openai-access",
-      "published_raw": "Tue, 08 Dec 2026 05:00:00 GMT",
-      "published_local": "2026-12-08 14:00",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "title_original": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "published_raw": "Wed, 09 Dec 2026 19:14:53 GMT",
+      "published_local": "2026-12-10 04:14",
       "primary_topic": "모델/출시",
       "topics": [
         "모델/출시",
         "기업/투자"
       ],
-      "issues": [
-        "기업 파트너십/투자"
-      ],
+      "issues": [],
       "keywords": [
-        "밀레니엄",
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "금융 AI"
+        "model",
+        "startup"
       ],
       "keywords_original": [
         "model",
-        "gpt",
-        "investment",
-        "기업 파트너십/투자"
+        "startup"
       ],
-      "summary": "글로벌 투자 회사인 밀레니엄(Millennium)이 OpenAI와 다년 계약을 체결하고 서비스 이용 범위를 확대한다. 이번 협약을 통해 밀레니엄은 ChatGPT와 Codex 모델에 대한 접근 권한을 더욱 넓히게 되었다. 양사는 단순한 도구 제공을 넘어 기술적 협력을 강화하는 방향으로 나아간다. 특히 OpenAI의 엔지니어들이 밀레니엄의 내부 팀과 지속적으로 협업할 예정이다. 이를 통해 투자 전략 수립 및 데이터 분석 과정에 최신 AI 기술을 직접 통합할 수 있다. 금융 산업의 복잡한 데이터를 처리하기 위해 맞춤형 AI 솔루션을 구축하는 것이 핵심이다. Codex를 활용한 코드 생성 및 자동화는 운용 효율성을 크게 높일 것으로 기대된다. ChatGPT의 자연어 처리 능력은 방대한 시장 보고서 분석 시간을 단축시킨다. 이번 파트너십은 금융권의 생성형 AI 도입이 가속화되고 있음을 보여주는 사례다. 밀레니엄은 AI 전문 지식을 내재화하여 경쟁 우위를 확보하려는 전략을 취하고 있다. 결과적으로 투자 프로세스의 디지털 전환과 지능형 자동화를 동시에 달성하고자 한다. 양사의 협력은 향후 금융 특화 AI 모델 발전의 중요한 이정표가 될 전망이다.",
-      "summary_original": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
+      "summary": "이 기사는 'What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)' 관련 내용을 다룬다. 공개된 기사 요약에 따르면 Dharma-AI was one of the startups Lenovo and NVIDIA selected for their hackathon. There, we trained two models, quantized two, served four at once and let two of them keep learning overnight, all on one ThinkStation PGX. This is the architecture, the training runs, the continuous learning loop, the… 핵심 배경과 세부 수치, 실제 적용 영향은 원문 링크에서 함께 확인하는 것이 좋다.",
+      "summary_original": "Dharma-AI was one of the startups Lenovo and NVIDIA selected for their hackathon. There, we trained two models, quantized two, served four at once and let two of them keep learning overnight, all on one ThinkStation PGX. This is the architecture, the training runs, the continuous learning loop, the numbers we measured, and where it still falls short. On November 28 and 29, five of us from Dharma spent the weekend at Lenovo's factory for a hackathon run by Lenovo and NVIDIA. The brief was to build something on the ThinkStation PGX, Lenovo's desktop machine built on the NVIDIA GB10 Grace Blackwell chip with 128 GB of unified memory, and push the hardware as far as it would go. We spent the two days on a problem that companies in regulated sectors keep bringing to us: letting people use the AI assistants they already rely on without letting sensitive company information leave with every pr…"
     },
     {
       "source": "OpenAI News",
       "authority": "official",
-      "title": "양자 내성 암호(PQC) 전환을 위한 글로벌 빅테크 공동 성명",
-      "title_original": "Joint statement on transition to post-quantum cryptography",
-      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "published_raw": "Wed, 02 Dec 2026 08:00:00 GMT",
-      "published_local": "2026-12-02 17:00",
+      "title": "OpenAI와 Moonshot, 폭력 관련 피해 방지를 위한 조기 개입 파트너십 체결",
+      "title_original": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "published_raw": "Wed, 09 Dec 2026 18:00:00 GMT",
+      "published_local": "2026-12-10 03:00",
+      "primary_topic": "모델/출시",
+      "topics": [
+        "모델/출시"
+      ],
+      "issues": [],
+      "keywords": [
+        "OpenAI",
+        "Moonshot",
+        "ChatGPT",
+        "폭력 방지",
+        "AI 안전"
+      ],
+      "keywords_original": [
+        "gpt"
+      ],
+      "summary": "OpenAI가 Moonshot과 파트너십을 맺고 ChatGPT의 안전 장치를 강화한다. 이번 협력의 핵심은 폭력 관련 피해를 사전에 방지하기 위한 조기 개입 시스템 도입이다. 사용자가 폭력적인 의도를 보이거나 위험한 징후가 포착될 경우, 채팅 내에서 즉각적인 경고 메시지를 제공한다. 심각한 위험이 감지되는 상황에서는 일시적으로 계정 사용을 중단시키는 조치를 취한다. Moonshot은 온라인상의 유해 콘텐츠 대응 및 위기 개입 분야의 전문성을 보유한 기관이다. 양사는 AI 모델이 단순히 답변을 거부하는 것을 넘어, 사용자에게 실질적인 도움과 자원을 연결하는 방식을 연구한다. 이는 AI 안전 가이드라인을 단순한 필터링에서 능동적인 보호 체계로 확장하려는 시도다. 특히 자해나 타인에 대한 폭력 징후를 조기에 발견하여 비극적인 사건을 예방하는 데 목적이 있다. 이러한 조치는 전 세계 사용자에게 적용되어 AI 서비스의 사회적 책임과 안전성을 높일 전망이다. 실무적으로는 AI 모델의 모니터링 정밀도가 향상되고, 위기 상황 대응 프로세스가 체계화될 것으로 보인다. OpenAI는 앞으로도 외부 전문가 그룹과의 협력을 통해 안전 메커니즘을 지속적으로 고도화할 계획이다. 이번 조치는 생성형 AI의 오남용을 막고 안전한 디지털 환경을 구축하는 중요한 단계가 될 것이다.",
+      "summary_original": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
+    },
+    {
+      "source": "Hugging Face Blog",
+      "authority": "official",
+      "title": "깨어나는 에이전트: CUGA의 리스닝, 실행 및 보고 방식",
+      "title_original": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "published_raw": "Wed, 09 Dec 2026 17:04:49 GMT",
+      "published_local": "2026-12-10 02:04",
+      "primary_topic": "에이전트/자동화",
+      "topics": [
+        "에이전트/자동화",
+        "오픈소스/개발자"
+      ],
+      "issues": [
+        "에이전트 워크플로 확장"
+      ],
+      "keywords": [
+        "CUGA",
+        "AI 에이전트",
+        "자율형 에이전트",
+        "GitHub 자동화",
+        "워크플로 자동화"
+      ],
+      "keywords_original": [
+        "agent",
+        "github",
+        "에이전트 워크플로 확장"
+      ],
+      "summary": "IBM Research는 사용자의 프롬프트 없이도 스스로 작동하는 CUGA 에이전트의 구현 방법을 소개했다. 기존 AI 에이전트들은 주로 채팅창에서 사용자의 입력이 있을 때만 반응하는 수동적인 구조였다. 하지만 실제 업무의 상당 부분은 단순한 질문 답변이 아니라 지속적인 모니터링과 보고 작업이다. CUGA는 프롬프트가 아닌 특정 신호를 기반으로 작동하여 스스로 깨어나는 능력을 갖췄다. 예를 들어, 매일 오전 9시에 GitHub 저장소를 확인해 미검토 풀 리퀘스트와 신규 이슈를 파악한다. 파악된 정보는 팀이 사용하는 디스코드와 같은 협업 툴로 자동 전송된다. 신규 이슈 발생 시 30분 이내에 피드에 반영되는 빠른 대응 속도를 보여준다. 이러한 방식은 관리자가 직접 확인하기 전에 에이전트가 먼저 정보를 전달하는 능동적 워크플로를 가능케 한다. 사용자는 더 이상 반복적인 확인 작업을 위해 에이전트에게 명령을 내릴 필요가 없다. 결과적으로 CUGA는 단순한 챗봇을 넘어 자율적인 업무 수행 도구로 확장된다. 이는 AI 에이전트의 활용 범위를 단순 질의응답에서 자동화된 운영 관리 영역으로 넓히는 계기가 된다. 개발자는 이를 통해 팀의 생산성을 높이고 핵심 업무에 더 집중할 수 있다.",
+      "summary_original": "It is easy to get a CUGA agent off the ground, now you want it to wake up periodically work without a prompt and send the result to the chat app that your team uses, let us show you how! Friday, 09:00. Three pull requests in cuga-agent still wait for a review. Since yesterday, contributors opened six PRs and eight issues. The CUGA maintainers know this before they open GitHub. The daily report is in their Discord, and each new issue was in the feed in less than 30 minutes. Nobody asked. An agent woke up, read the repositories, told the team and went back to sleep. Most AI agents wait in a chat window. They answer only when a person types. They are good listeners, but they never speak first. But most work that we give to an agent is not a question. That is what this post is about: agents that start from a signal, not a prompt, and answer in the chat app your team already uses . In this p…"
+    },
+    {
+      "source": "Google Blog AI",
+      "authority": "official",
+      "title": "구글, 정책 입안자를 위한 AI 연구 보조 도구 'Policy Compass' 공동 설계",
+      "title_original": "We’re co-designing an AI research assistant for policymakers.",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "published_raw": "Wed, 09 Dec 2026 17:00:00 +0000",
+      "published_local": "2026-12-10 02:00",
       "primary_topic": "정책/규제/안전",
       "topics": [
         "정책/규제/안전"
       ],
       "issues": [
-        "비용/성능 경쟁"
+        "정책/규제 변화"
       ],
       "keywords": [
-        "양자 내성 암호",
-        "PQC",
-        "NIST",
-        "사이버 보안",
-        "빅테크 공동 성명"
+        "Policy Compass",
+        "구글 리서치",
+        "남아프리카 공화국",
+        "정책 시뮬레이션",
+        "AI 거버넌스"
       ],
       "keywords_original": [
-        "nist",
-        "비용/성능 경쟁"
+        "policy",
+        "정책/규제 변화"
       ],
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, Oracle 등 주요 기술 기업들이 공동 성명을 발표했다. 이들은 미국 정부가 촉구한 NIST(미국 국립표준기술연구소)의 양자 내성 암호(PQC) 표준의 신속한 도입에 지지를 표명했다. 양자 컴퓨팅의 발전은 기존 공개키 암호 체계를 무력화할 수 있는 잠재적 위협이 된다. 이에 따라 미래 보안 위협에 대비해 암호화 표준을 업데이트하는 것이 시급한 과제로 떠올랐다. NIST는 양자 컴퓨터 공격에도 견딜 수 있는 새로운 암호 알고리즘 표준을 개발해 제시하고 있다. 참여 기업들은 데이터 보호와 사이버 보안 강화를 위해 이러한 표준을 빠르게 적용하겠다고 약속했다. 이번 협력은 개별 대응을 넘어 산업 전반의 보안 인프라를 상향 평준화하려는 목적을 가진다. 특히 클라우드와 AI 모델 운영 기업들에게 데이터 무결성 유지는 핵심적인 요소다. 실무적으로는 기존 시스템의 암호화 모듈을 PQC 표준으로 교체하는 대규모 업데이트가 수반될 전망이다. 기업들은 성능 저하를 최소화하며 보안성을 높이는 최적의 구현 방안을 모색하고 있다. 이번 성명은 양자 시대에 앞서 글로벌 빅테크들이 선제적으로 보안 체계를 구축하려는 의지를 보여준다. 향후 NIST 표준 확산에 따라 디지털 보안 생태계의 패러다임이 변화할 것으로 예상된다.",
-      "summary_original": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
+      "summary": "구글이 남아프리카 공화국의 정책 입안자들이 초안 정책을 테스트할 수 있도록 돕는 AI 어시스턴트 'Policy Compass'를 공동 설계하고 있습니다. 이 도구는 복잡한 정책 결정 과정에서 데이터 기반의 의사결정을 지원하기 위해 개발되었습니다. Policy Compass는 정책 입안자가 제안된 규제나 법안이 사회에 미칠 잠재적 영향을 시뮬레이션하고 분석하는 기능을 제공합니다. 이를 통해 정책의 허점을 사전에 발견하고 예상치 못한 부작용을 최소화하는 것이 핵심 목표입니다. 구글 리서치 팀은 현지 정부 및 전문가들과 협력하여 실제 정책 환경에 최적화된 모델을 구축하고 있습니다. 특히 남아프리카 공화국의 특수한 사회경제적 맥락을 반영하여 AI가 보다 정확한 예측을 수행하도록 설계되었습니다. 이 프로젝트는 AI가 단순한 정보 제공을 넘어 실제 거버넌스 체계의 효율성을 높이는 사례가 될 것으로 보입니다. 정책 입안자들은 방대한 양의 문서를 빠르게 분석하고 다양한 시나리오를 테스트함으로써 업무 시간을 단축할 수 있습니다. 또한 증거 기반의 정책 수립을 통해 행정의 투명성과 신뢰도를 높이는 효과가 기대됩니다. 구글은 이번 협력을 통해 AI 기술이 공공 부문의 복잡한 문제를 해결하는 방식을 탐구하고 있습니다. 향후 이 모델의 성과에 따라 다른 국가나 지역으로의 확장 가능성도 열려 있습니다. 결과적으로 Policy Compass는 기술과 정책의 융합을 통해 더 나은 공공 서비스를 제공하는 것을 지향합니다.",
+      "summary_original": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
     },
     {
       "source": "OpenAI News",
       "authority": "official",
-      "title": "OpenAI와 Salesforce, 파트너십 확대로 ChatGPT에 Salesforce 워크플로 통합",
-      "title_original": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "published_raw": "Wed, 02 Dec 2026 01:05:00 GMT",
-      "published_local": "2026-12-02 10:05",
-      "primary_topic": "기업/투자",
+      "title": "마즈다와 OpenAI, Astra를 통한 자동차 디자인의 재정의",
+      "title_original": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "published_raw": "Wed, 09 Dec 2026 16:00:00 GMT",
+      "published_local": "2026-12-10 01:00",
+      "primary_topic": "에이전트/자동화",
       "topics": [
-        "기업/투자",
+        "에이전트/자동화"
+      ],
+      "issues": [
+        "에이전트 워크플로 확장"
+      ],
+      "keywords": [
+        "마즈다",
+        "OpenAI",
+        "Astra",
+        "AI 에이전트",
+        "자동차 디자인"
+      ],
+      "keywords_original": [
+        "agent",
+        "에이전트 워크플로 확장"
+      ],
+      "summary": "마즈다와 OpenAI가 협력하여 자동차 디자인 프로세스에 AI 에이전트를 도입하는 방안을 탐색하고 있습니다. 이번 협업의 핵심은 OpenAI의 Astra 모델을 활용해 설계 효율성을 극대화하는 것입니다. 양사는 시뮬레이션을 통해 충돌 부품의 성능을 테스트하고 안전성을 검증하는 과정을 자동화하고 있습니다. 또한 공기역학적 성능을 개선하기 위한 최적의 설계를 도출하는 데 AI 에이전트를 활용합니다. 이는 기존의 수동 설계 방식에서 벗어나 데이터 기반의 빠른 반복 실험을 가능하게 합니다. AI 에이전트는 복잡한 설계 변수를 분석하여 엔지니어에게 최적의 대안을 제시하는 역할을 수행합니다. 이러한 접근 방식은 차량 개발 주기 단축과 비용 절감이라는 실무적 이점을 제공합니다. 또한 미래 자동차 연구를 위한 기초 데이터를 수집하고 분석하는 체계를 구축하고 있습니다. 이번 프로젝트는 단순한 도구 도입을 넘어 자동차 설계 워크플로 자체를 확장하는 시도입니다. 마즈다는 이를 통해 디자인 혁신과 기술적 완성도를 동시에 높이려는 전략을 가지고 있습니다. OpenAI의 최신 AI 기술이 제조 산업의 물리적 설계 영역으로 확장된 사례로 평가받습니다. 향후 더 정교한 시뮬레이션 모델과 결합하여 차세대 모빌리티 설계에 기여할 전망입니다.",
+      "summary_original": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "authority": "media",
+      "title": "2030년 AI 파멸을 예고한 보고서, 현재 진행 상황을 점검하다",
+      "title_original": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "published_raw": "Wed, 09 Dec 2026 14:54:05 +0000",
+      "published_local": "2026-12-09 23:54",
+      "primary_topic": "모델/출시",
+      "topics": [
         "모델/출시"
       ],
       "issues": [
-        "에이전트 워크플로 확장",
-        "기업 파트너십/투자"
+        "신규 모델/제품 발표"
       ],
       "keywords": [
-        "OpenAI",
-        "Salesforce",
-        "ChatGPT",
-        "CRM",
-        "워크플로 자동화"
+        "AI Futures Project",
+        "AI 2027",
+        "다니엘 코코타일로",
+        "AI 파멸",
+        "AGI"
       ],
       "keywords_original": [
-        "partnership",
-        "revenue",
-        "gpt",
-        "에이전트 워크플로 확장",
-        "기업 파트너십/투자"
+        "release",
+        "신규 모델/제품 발표"
       ],
-      "summary": "OpenAI와 Salesforce가 전략적 파트너십을 확대하여 기업용 워크플로 통합을 강화한다. 이번 협력을 통해 영업, 마케팅, 수익 운영 워크플로가 ChatGPT와 dots에 도입된다. 업데이트된 플러그인을 통해 사용자는 Salesforce의 데이터를 ChatGPT 내에서 직접 활용할 수 있게 된다. 이를 통해 기업 사용자는 복잡한 데이터 입력 과정 없이 AI를 통해 고객 관계 관리(CRM) 업무를 효율화할 수 있다. 특히 영업 팀은 리드 관리와 기회 추적 과정을 자동화하여 생산성을 높일 수 있을 것으로 기대된다. 마케팅 팀은 고객 데이터를 기반으로 한 맞춤형 캠페인 전략을 ChatGPT를 통해 빠르게 수립할 수 있다. 수익 운영 담당자는 실시간 데이터 분석과 보고서 작성을 자동화하여 의사결정 속도를 높일 수 있다. 이번 통합은 단순한 챗봇 기능을 넘어 실제 비즈니스 프로세스를 AI가 직접 수행하는 에이전트 기반 워크플로로의 진화를 의미한다. Salesforce의 강력한 CRM 생태계와 OpenAI의 최신 LLM 기술이 결합되어 기업용 AI의 실용성이 극대화된다. 기업들은 이를 통해 반복적인 행정 업무를 줄이고 핵심 전략 수립에 더 많은 시간을 할애할 수 있게 된다. 양사는 앞으로도 기업 고객의 요구사항을 반영하여 통합 기능을 지속적으로 고도화할 계획이다. 이번 파트너십 확장은 AI가 기업의 실제 운영 체제에 깊숙이 통합되는 중요한 사례가 될 전망이다.",
-      "summary_original": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
+      "summary": "2025년 4월, 비영리 연구 단체 AI Futures Project는 AI 발전 경로를 상세히 예측한 'AI 2027' 보고서를 발표했다. 주 저자인 전 OpenAI 연구원 다니엘 코코타일로는 이 보고서를 통해 2030년까지 인류에게 치명적인 'AI 파멸'이 올 수 있다고 경고했다. MIT 테크놀로지 리뷰는 해당 예측이 현재 시점에서 실제로 실현되고 있는지 분석했다. 보고서는 컴퓨팅 자원의 기하급수적 증가와 알고리즘 효율성 개선이 AI 지능을 폭발적으로 성장시킬 것으로 보았다. 특히 범용 인공지능(AGI)의 등장 시점을 앞당겨 예측하며 사회 시스템의 붕괴 가능성을 제기했다. 분석 결과, 하드웨어 성능 향상은 예측치에 부합하나 소프트웨어적 도약은 예상보다 완만하다는 평가다. 또한 데이터 고갈과 에너지 공급 제약이라는 현실적 장벽이 주요 변수로 작용하고 있다. 이러한 예측은 AI 안전성 연구의 중요성을 부각하며 규제 기관의 선제적 대응 필요성을 시사한다. 실무적으로는 AI 개발 속도에 맞춘 거버넌스 구축과 리스크 관리 체계가 강조된다. 2030년 파멸 시나리오는 여전히 논쟁적이지만 기술적 특이점에 대한 경각심을 주는 지표가 된다. 이번 점검은 AI 발전 속도가 단순한 선형적 증가가 아님을 확인시켜 주었다.",
+      "summary_original": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…"
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "authority": "media",
+      "title": "성장의 촉매제가 되는 사기 방지 기술",
+      "title_original": "Fraud prevention as a catalyst for growth",
+      "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "published_raw": "Wed, 09 Dec 2026 14:22:13 +0000",
+      "published_local": "2026-12-09 23:22",
+      "primary_topic": "기타",
+      "topics": [
+        "기타"
+      ],
+      "issues": [],
+      "keywords": [
+        "Fundwell",
+        "사기 방지",
+        "온보딩",
+        "핀테크",
+        "AI 검증"
+      ],
+      "keywords_original": [],
+      "summary": "금융 플랫폼 Fundwell은 단순 대출 서비스를 넘어 기업의 효율적인 자금 관리를 돕는 종합 디지털 금융 도구 세트를 구축하고자 했습니다. 하지만 서비스 확장 과정에서 심각한 성장 정체 문제에 직면했습니다. 신규 신청자들이 서류를 업로드하는 과정이 매우 번거롭고 복잡했기 때문입니다. 이로 인해 많은 잠재 고객이 가입 단계에서 이탈하거나 프로세스 완료에 어려움을 겪었습니다. Fundwell은 이러한 마찰을 줄이기 위해 사기 방지 및 신원 확인 프로세스의 혁신이 필요함을 깨달았습니다. 기존의 수동 서류 검토 방식은 보안성과 효율성 모두에서 한계를 보였습니다. 이에 따라 AI 기반의 자동화된 사기 방지 시스템을 도입하여 온보딩 과정을 간소화하는 전략을 세웠습니다. 정교한 검증 기술은 보안을 강화하는 동시에 사용자 경험을 획기적으로 개선했습니다. 결과적으로 복잡한 서류 제출 단계가 줄어들며 고객 전환율이 상승하는 효과를 거두었습니다. 이는 사기 방지 기술이 단순한 리스크 관리를 넘어 비즈니스 성장의 핵심 동력이 될 수 있음을 보여줍니다. 실무적으로는 규제 준수와 사용자 편의성이라는 상충하는 가치를 동시에 달성한 사례입니다. 앞으로 AI 기반 검증 솔루션은 핀테크 산업의 확장성을 결정짓는 필수 요소가 될 전망입니다.",
+      "summary_original": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring…"
+    },
+    {
+      "source": "OpenAI News",
+      "authority": "official",
+      "title": "AI는 얼마나 많은 물과 전력을 사용하는가?",
+      "title_original": "How much water and electricity does AI use?",
+      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "published_raw": "Wed, 09 Dec 2026 09:00:00 GMT",
+      "published_local": "2026-12-09 18:00",
+      "primary_topic": "모델/출시",
+      "topics": [
+        "모델/출시"
+      ],
+      "issues": [],
+      "keywords": [
+        "AI 환경 영향",
+        "에너지 소비",
+        "물 사용량",
+        "탄소 배출",
+        "ChatGPT"
+      ],
+      "keywords_original": [
+        "gpt"
+      ],
+      "summary": "OpenAI는 ChatGPT와 Codex 쿼리를 처리하는 데 소모되는 에너지, 물, 탄소 배출량을 추정하는 새로운 연구 결과를 발표했습니다. 이번 연구는 대규모 언어 모델의 운영 과정에서 발생하는 환경적 영향을 정량적으로 분석하는 데 중점을 두었습니다. 특히 데이터 센터의 전력 소비량과 서버 냉각을 위해 사용되는 막대한 양의 물 사용량을 상세히 다루었습니다. 연구팀은 하드웨어 효율성과 데이터 센터의 냉각 시스템 성능을 기반으로 한 분석 방법론을 적용했습니다. 분석 결과, AI 모델의 규모가 커질수록 추론 단계에서 필요한 자원 소모량이 급격히 증가하는 경향을 보였습니다. 이는 모델의 성능 향상이 환경적 비용 증가와 밀접하게 연결되어 있음을 시사합니다. OpenAI는 이번 발표를 통해 AI 기술의 투명성을 높이고 지속 가능한 개발 방향을 모색하고자 합니다. 다만 데이터 센터의 위치나 전력망의 에너지 믹스에 따라 실제 배출량은 차이가 있을 수 있다는 한계점도 명시했습니다. 이러한 연구는 향후 AI 인프라 설계 시 에너지 효율적인 하드웨어 도입의 필요성을 강조합니다. 또한 모델 최적화를 통해 동일한 성능을 유지하면서 자원 소모를 줄이는 기술적 과제를 제시했습니다. 실무적으로는 기업들이 AI 도입 시 탄소 발자국을 고려한 운영 전략을 수립하는 데 기초 자료가 될 것입니다. 결과적으로 AI의 발전과 환경 보호 사이의 균형을 맞추는 것이 미래 AI 산업의 핵심 과제가 될 전망입니다.",
+      "summary_original": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
     }
   ]
 }
